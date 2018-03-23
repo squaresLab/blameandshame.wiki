@@ -8,4 +8,4 @@
 
 * Was the bug reported on the issue tracker? Did was the user that reported the bug the one who fixed it?
 
-* How many bugs are the result of refucktoring or API migrations?
+* How many bugs are the result of refucktoring or API migrations? There is reason to believe that we could tackle that subset of bugs quite effectively, but is that subset large enough to warrant our research efforts?
