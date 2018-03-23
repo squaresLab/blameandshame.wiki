@@ -3,3 +3,7 @@
 - Regressions vs. TDD vs. bad tests?
 
 - Does the stack trace provide useful information for localising the bug or developer fix? (I.e., should we try to use stack trace information to guide APR.)
+
+* How quickly was the bug fixed by the developer? Could APR have fixed the bug within that window of time?
+
+* Was the bug reported on the issue tracker? Did was the user that reported the bug the one who fixed it?
