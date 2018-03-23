@@ -7,3 +7,5 @@
 * How quickly was the bug fixed by the developer? Could APR have fixed the bug within that window of time?
 
 * Was the bug reported on the issue tracker? Did was the user that reported the bug the one who fixed it?
+
+* How many bugs are the result of refucktoring or API migrations?
