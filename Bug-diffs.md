@@ -87,8 +87,8 @@
 |https://github.com/yamcs/yamcs/compare/421daa1d12aa50809526e28cca87b30023681f2f...20b9c6fc9c78096fe5465f0cc9fe12f6536798bc||
 |https://github.com/yamcs/yamcs/compare/515c1fdcd2bc11bd7d6dac92e8fa9ab233d26d95...9ae58bace77bf2afd26556459a9eaf5b3130b758||
 |https://github.com/yamcs/yamcs/compare/5626627ed88f9be59b5de5ae3dc077ea79f3a721...ce974a3d31a36932e02ffba02e6ff556a6c50c6c||
-|https://github.com/yamcs/yamcs/compare/57733a8193ac83768620c3e3d8594714f9bcf149...6050e423779f275ca42323c8c284f717708d268e||
-|https://github.com/yamcs/yamcs/compare/6103f6a73fed265469096622e3a8805f03eed945...e915e7728a323a15a9b412ff08687458e0a8e643||
-|https://github.com/yamcs/yamcs/compare/a368981fe7c7eb62099acbb7f89cdcb80ed38bba...69d9c14ffc0f15b74cd1db4b448eb0a303769432||
-|https://github.com/yamcs/yamcs/compare/b0d602270fcb7f5fe63326dcdff519bc24768eb3...845026aa6e0d3747902dbd7d1da3b6ba4ec99a09||
+|https://github.com/yamcs/yamcs/compare/57733a8193ac83768620c3e3d8594714f9bcf149...6050e423779f275ca42323c8c284f717708d268e|Fixes test|
+|https://github.com/yamcs/yamcs/compare/6103f6a73fed265469096622e3a8805f03eed945...e915e7728a323a15a9b412ff08687458e0a8e643|Inserts null check (w/default value)|
+|https://github.com/yamcs/yamcs/compare/a368981fe7c7eb62099acbb7f89cdcb80ed38bba...69d9c14ffc0f15b74cd1db4b448eb0a303769432|Inserts null check|
+|https://github.com/yamcs/yamcs/compare/b0d602270fcb7f5fe63326dcdff519bc24768eb3...845026aa6e0d3747902dbd7d1da3b6ba4ec99a09|Fixes test|
 |https://github.com/yamcs/yamcs/compare/c9c352c9da4e92d2a96ca757ed77647de809c82e...a5504853f85492c7aa759df9b17ebc0a3f3b9f71||
