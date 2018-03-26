@@ -79,9 +79,9 @@
 |https://github.com/web2py/web2py/compare/7bfa85fa10beebb3cae82516de28a7371c74b6cb...6ecc147d8c32448ab5e4999f20968fa122be37bd||
 |https://github.com/web2py/web2py/compare/b4f3784136c1db9aeab624ecd381eb2168bcb59f...75b8ceb0220cd22f85d0de8ab90b405cb5a8b4a1||
 |https://github.com/Whiley/WhileyCompiler/compare/0c23f51bd60c217a5ceba3153ad88471fca1d059...5704dc79340472b833aa83bc95e44dec0cb472bd||
-|https://github.com/Whiley/WhileyCompiler/compare/458c4bf5f047d4107c1b9fd94d0015cef4891a84...b489b86f3db3cc475a3b5ec028de091f72c8c7e3||
-|https://github.com/Whiley/WhileyCompiler/compare/651b7931d6a114c584855a526ad72b74951358de...307c39aa6d4634aae47f3d5bcb6c0e615e0bbf15||
-|https://github.com/yamcs/yamcs/compare/078176e63115d9fee9cb60beca8cd14590729dc1...5d18ea9672facf14cfb3032bc87db883790ef61d||
+|https://github.com/Whiley/WhileyCompiler/compare/458c4bf5f047d4107c1b9fd94d0015cef4891a84...b489b86f3db3cc475a3b5ec028de091f72c8c7e3|...updates version number in pom.xml. Why does this impact build status??|
+|https://github.com/Whiley/WhileyCompiler/compare/651b7931d6a114c584855a526ad72b74951358de...307c39aa6d4634aae47f3d5bcb6c0e615e0bbf15|"Updates build settings" (checks in a jar?)|
+|https://github.com/yamcs/yamcs/compare/078176e63115d9fee9cb60beca8cd14590729dc1...5d18ea9672facf14cfb3032bc87db883790ef61d|Removes obsolete test|
 |https://github.com/yamcs/yamcs/compare/0e40a6e9584fa26d35f46d83df7c192ba4cb26e1...5bdd085ff25799cc289a915e8aa07734bdaa6f0b||
 |https://github.com/yamcs/yamcs/compare/2c6051c6dab519765917597aa6cfc168287e5941...26db26e25b54420600e043e0433f8400dd24bcb4||
 |https://github.com/yamcs/yamcs/compare/421daa1d12aa50809526e28cca87b30023681f2f...20b9c6fc9c78096fe5465f0cc9fe12f6536798bc||
