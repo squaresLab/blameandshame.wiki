@@ -22,19 +22,19 @@
 |https://github.com/cbeust/testng/compare/56b57ca492080f76d0d3377bb05fa04608f319f7...c15a490ec4c9dea4661baa063559ef4fd22f2cd5||
 |https://github.com/cbeust/testng/compare/cd97c53cc236bc6aecbf8da4c57329ed54d6cca5...33658e092e2ea113f39cf5e585d81142651d8dd9||
 |https://github.com/cbeust/testng/compare/d31a1e62af0479a751fd21803f72912ea114cc6d...2296d9bf204009fda8f7ff155eb07fc6aadaf132||
-|https://github.com/checkstyle/checkstyle/compare/4a7d16a600e67f26b2188e222f9616c298f8ed31...519c99902fd56123383e21f007ab69c55b16fd2e||
-|https://github.com/checkstyle/checkstyle/compare/4e5be63031a9eb9ccfd62399f554f54e72df9337...620f59331ebeca9e2536aedd286481902c83ed4c||
-|https://github.com/checkstyle/checkstyle/compare/53f5766628184d4fc6bf7d5be39c8a526bc2a13f...1bd277e9ac133f79ddb8645b59bdce89300a90d7||
-|https://github.com/checkstyle/checkstyle/compare/58f3c6996f38d0d74828689fbab3311244f8afc5...759b932a487f75289c414b2be0f323a944ec995b||
-|https://github.com/checkstyle/checkstyle/compare/6370bd4a8ad7f2affeece4bcfcfa0dcd9b13a01d...a15aacf77a4fd9c678ac7f28b90d9eaadd244af8||
+|https://github.com/checkstyle/checkstyle/compare/4a7d16a600e67f26b2188e222f9616c298f8ed31...519c99902fd56123383e21f007ab69c55b16fd2e|Disables checks (in an xml) to avoid a NPE in that check, presumably. This is awesome because it's TOTALLY an "overfitting" human patch.  I am amused.|
+|https://github.com/checkstyle/checkstyle/compare/4e5be63031a9eb9ccfd62399f554f54e72df9337...620f59331ebeca9e2536aedd286481902c83ed4c|...adds a comment to a file called circle.yml.  A COMMENT. WHY DID THIS BUILD FAIL.|
+|https://github.com/checkstyle/checkstyle/compare/53f5766628184d4fc6bf7d5be39c8a526bc2a13f...1bd277e9ac133f79ddb8645b59bdce89300a90d7|Modifies README.  WHY DID A BUILD FAIL.|
+|https://github.com/checkstyle/checkstyle/compare/58f3c6996f38d0d74828689fbab3311244f8afc5...759b932a487f75289c414b2be0f323a944ec995b|Removes trailing whitespace in an XML file and why did this make a build fail? PENGUINS.|
+|https://github.com/checkstyle/checkstyle/compare/6370bd4a8ad7f2affeece4bcfcfa0dcd9b13a01d...a15aacf77a4fd9c678ac7f28b90d9eaadd244af8|Fixes tests.|
 |https://github.com/checkstyle/checkstyle/compare/d3bafb185b09d28c75ee3d160abe710a43b00d5f...585738d956083eb27fb57a6e3f43c9c05ef43d70||
-|https://github.com/checkstyle/checkstyle/compare/ddf1ce6549e79bd441a5a5c3a438bc133072a6ed...a5369c60d178b436379e32e146aac24f50aa87cc||
+|https://github.com/checkstyle/checkstyle/compare/ddf1ce6549e79bd441a5a5c3a438bc133072a6ed...a5369c60d178b436379e32e146aac24f50aa87cc|Fixes tests, and I think checkstyle config.|
 |https://github.com/GoClipse/goclipse/compare/09f8bb359583157a2ab4cc65885680739160bf6f...6ad36e4cedb8a3f19e23f7c33c39e97c2c42dd2f||
-|https://github.com/GoClipse/goclipse/compare/10ed9fc65195b4e1d0b32ba0d7727f99b8fe16a7...b037b357f807a0ebfe45404343b001e71cc0ff4a||
-|https://github.com/GoClipse/goclipse/compare/1cd6a7763f12683b4f3242cc77efd1b79b23f2b6...176035f799790449c7ce8a9c1c80260f0f1c4479||
-|https://github.com/GoClipse/goclipse/compare/3ca0ff474441288510ade60bcd2ecefdf04f78ba...5189978cec596ca86f7247d23fb439ade9288647||
-|https://github.com/GoClipse/goclipse/compare/4eea39a450d9a07781cff3a6a923cf0d06ad08d9...21836d765607c06fea7dbee83caf4e932aa45e5c||
-|https://github.com/GoClipse/goclipse/compare/55e69a58a8ae0268ba1630743f7e6a9778ea6d95...8d38732ce322b7cf69fead1879bcb0fb8a56ae69||
+|https://github.com/GoClipse/goclipse/compare/10ed9fc65195b4e1d0b32ba0d7727f99b8fe16a7...b037b357f807a0ebfe45404343b001e71cc0ff4a|Fixes tests.|
+|https://github.com/GoClipse/goclipse/compare/1cd6a7763f12683b4f3242cc77efd1b79b23f2b6...176035f799790449c7ce8a9c1c80260f0f1c4479|Fixes tests.|
+|https://github.com/GoClipse/goclipse/compare/3ca0ff474441288510ade60bcd2ecefdf04f78ba...5189978cec596ca86f7247d23fb439ade9288647|Modifies build.properties|
+|https://github.com/GoClipse/goclipse/compare/4eea39a450d9a07781cff3a6a923cf0d06ad08d9...21836d765607c06fea7dbee83caf4e932aa45e5c|Fixes tests.|
+|https://github.com/GoClipse/goclipse/compare/55e69a58a8ae0268ba1630743f7e6a9778ea6d95...8d38732ce322b7cf69fead1879bcb0fb8a56ae69|Fixes tests (I think).|
 |https://github.com/GoClipse/goclipse/compare/7c6dc7a12e0dedde5a934106ddbb282ebaf8d0cd...8465a83c712eaf95e965112e77b190de0065ff6a|Fixes tests.|
 |https://github.com/GoClipse/goclipse/compare/d3272165138be4e581379e84f0e0c0f293eb9c47...1b15b05debe5dfee58e616a719c319a86c206e1d||
 |https://github.com/GoClipse/goclipse/compare/f737d664794570bb2a319d7bff9111f2c0ca9e0a...1f7bf7775a8cd5e33a0507a2f41abb712ae4917f||
