@@ -4,24 +4,24 @@
 |https://github.com/apache/commons-lang/compare/27d3d40f7c6e97979d08517b0c04c1bb1774a9b2...e702828e7b34c6a9f1ae4eb6bbf07e60445ec8aa||
 |https://github.com/apache/commons-lang/compare/314b6b56bec4af56dba667d66a25c1613f4bc800...8cafd87c83f4197f7e8d14de8cba453c844266c0||
 |https://github.com/apache/commons-lang/compare/3ce7f9eecfacbf3de716a8338ad4929371a66ca2...4282efae5f4ab456cef3acac5574f13f4f450b9e||
-|https://github.com/apache/commons-lang/compare/585b1cb97b4b9e81b55d68e04b6c1e1195058a8f...5a87fa172eb1368fe413af34511d1eb3f2674a9f||
-|https://github.com/apache/commons-lang/compare/7587431987258e94748d5f2fda1e6ca049a21600...53def501409cd1f9e20ac43edba6f2949bb366c8||
-|https://github.com/apache/commons-lang/compare/b7cc7a1c7ba803e37218e53825c8aa1534071796...d61090ab64dcf411d7f1db0b6a9890af74238580||
-|https://github.com/apache/commons-lang/compare/f2d8493ac44995170ff84bb895e3a73e0127cc68...daeed97201c060563c9509e7d63b23094cb31664||
+|https://github.com/apache/commons-lang/compare/585b1cb97b4b9e81b55d68e04b6c1e1195058a8f...5a87fa172eb1368fe413af34511d1eb3f2674a9f|"Add missing JavaDocs to make checkstyle happy."|
+|https://github.com/apache/commons-lang/compare/7587431987258e94748d5f2fda1e6ca049a21600...53def501409cd1f9e20ac43edba6f2949bb366c8|Removes wildcard static import; I'm guessing it fixes a checkstyle failure.|
+|https://github.com/apache/commons-lang/compare/b7cc7a1c7ba803e37218e53825c8aa1534071796...d61090ab64dcf411d7f1db0b6a9890af74238580|Modifies checkstyle suppressions and pom.xml|
+|https://github.com/apache/commons-lang/compare/f2d8493ac44995170ff84bb895e3a73e0127cc68...daeed97201c060563c9509e7d63b23094cb31664|...commit message suggests that something is actually done, but actual change is removal of whitespace in a comment. Sam confused.|
 |https://github.com/bwhmather/verktyg/compare/71dc420c22fadbae064c46b426e093bec7b86f32...2c50fdf92f285a98badbdfa2d72ccc27f34d4b11||
-|https://github.com/byteweaver/django-coupons/compare/4776a4e472e3a14cf475e95f0e146fc3f79b50eb...8368e76e93962d1e790da9249a829da2046088f5||
-|https://github.com/Cal-CS-61A-Staff/ok/compare/1aedbbaaa92d76b47f54d475ed9f42759dd370ca...80fca8de8e8dbd07c59688a98bd4d8fa89c022a4||
+|https://github.com/byteweaver/django-coupons/compare/4776a4e472e3a14cf475e95f0e146fc3f79b50eb...8368e76e93962d1e790da9249a829da2046088f5|Fixes tests.|
+|https://github.com/Cal-CS-61A-Staff/ok/compare/1aedbbaaa92d76b47f54d475ed9f42759dd370ca...80fca8de8e8dbd07c59688a98bd4d8fa89c022a4|Thing 1: This repo is a UC Berkeley course repo ([https://cs61a.org/])|
 |https://github.com/Cal-CS-61A-Staff/ok/compare/507c58217e5703f89c01b66ca58387ea7194b57e...372ca9fa827bc128aaefe5f1522ba1c0451477e0||
 |https://github.com/Cal-CS-61A-Staff/ok/compare/7cc84486a5d871bd01e65eaea4bbe15619e5b2d7...d880d41fbd9b7807d21fee016e5e0984c969e5da||
-|https://github.com/Cal-CS-61A-Staff/ok/compare/84e1d7ced9fe117d74dae66a06c03b5309ced585...d9a93c53a5aaab9f2ca9ce7d879efb94ed92615e||
+|https://github.com/Cal-CS-61A-Staff/ok/compare/84e1d7ced9fe117d74dae66a06c03b5309ced585...d9a93c53a5aaab9f2ca9ce7d879efb94ed92615e|Fix test configs.|
 |https://github.com/Cal-CS-61A-Staff/ok/compare/ab90f428892ead18fdcea8488b09317b3192447a...739d34add7171258d6df74d5d0c40972bf5de237||
-|https://github.com/Cal-CS-61A-Staff/ok/compare/b9f229f662ef25483215131cd260dfe05cab81e2...345c186a0cb0185e919a5894472fde91761282c1||
+|https://github.com/Cal-CS-61A-Staff/ok/compare/b9f229f662ef25483215131cd260dfe05cab81e2...345c186a0cb0185e919a5894472fde91761282c1|Fixes test.|
 |https://github.com/Cal-CS-61A-Staff/ok/compare/e8153ac3bf017c0750962ce25601370d67335dc3...20cbe9d08aca672dfdfc7f0eedad00ebb3d3a87f||
-|https://github.com/cbeust/testng/compare/20d161692fc7a7e9b8d32995844707f2b637c6db...91dbce09e10822b2a74a8497ef067834c0d5a450||
-|https://github.com/cbeust/testng/compare/3749eb2262c5c4d12163ad0badf9e1924ff1e715...088b3ff9d18e5ace6845021175586eaf2d74b976||
-|https://github.com/cbeust/testng/compare/56b57ca492080f76d0d3377bb05fa04608f319f7...c15a490ec4c9dea4661baa063559ef4fd22f2cd5||
-|https://github.com/cbeust/testng/compare/cd97c53cc236bc6aecbf8da4c57329ed54d6cca5...33658e092e2ea113f39cf5e585d81142651d8dd9||
-|https://github.com/cbeust/testng/compare/d31a1e62af0479a751fd21803f72912ea114cc6d...2296d9bf204009fda8f7ff155eb07fc6aadaf132||
+|https://github.com/cbeust/testng/compare/20d161692fc7a7e9b8d32995844707f2b637c6db...91dbce09e10822b2a74a8497ef067834c0d5a450|Fixes tests.|
+|https://github.com/cbeust/testng/compare/3749eb2262c5c4d12163ad0badf9e1924ff1e715...088b3ff9d18e5ace6845021175586eaf2d74b976|Fixes tests.|
+|https://github.com/cbeust/testng/compare/56b57ca492080f76d0d3377bb05fa04608f319f7...c15a490ec4c9dea4661baa063559ef4fd22f2cd5|Fixes tests.|
+|https://github.com/cbeust/testng/compare/cd97c53cc236bc6aecbf8da4c57329ed54d6cca5...33658e092e2ea113f39cf5e585d81142651d8dd9|Fixes tests.|
+|https://github.com/cbeust/testng/compare/d31a1e62af0479a751fd21803f72912ea114cc6d...2296d9bf204009fda8f7ff155eb07fc6aadaf132|Fix test, and classpath.|
 |https://github.com/checkstyle/checkstyle/compare/4a7d16a600e67f26b2188e222f9616c298f8ed31...519c99902fd56123383e21f007ab69c55b16fd2e|Disables checks (in an xml) to avoid a NPE in that check, presumably. This is awesome because it's TOTALLY an "overfitting" human patch.  I am amused.|
 |https://github.com/checkstyle/checkstyle/compare/4e5be63031a9eb9ccfd62399f554f54e72df9337...620f59331ebeca9e2536aedd286481902c83ed4c|...adds a comment to a file called circle.yml.  A COMMENT. WHY DID THIS BUILD FAIL.|
 |https://github.com/checkstyle/checkstyle/compare/53f5766628184d4fc6bf7d5be39c8a526bc2a13f...1bd277e9ac133f79ddb8645b59bdce89300a90d7|Modifies README.  WHY DID A BUILD FAIL.|
