@@ -1,13 +1,13 @@
 |Link|Comments|
 |----|--------|
 |https://github.com/apache/commons-lang/compare/0446364ffa1c476dfdd95df5be94444f847973f3...859224ffadb79147088840732236c1fad341d842||
-|https://github.com/apache/commons-lang/compare/27d3d40f7c6e97979d08517b0c04c1bb1774a9b2...e702828e7b34c6a9f1ae4eb6bbf07e60445ec8aa||
+|https://github.com/apache/commons-lang/compare/27d3d40f7c6e97979d08517b0c04c1bb1774a9b2...e702828e7b34c6a9f1ae4eb6bbf07e60445ec8aa|Fixes test, modifies checkstyle suppressions.|
 |https://github.com/apache/commons-lang/compare/314b6b56bec4af56dba667d66a25c1613f4bc800...8cafd87c83f4197f7e8d14de8cba453c844266c0||
-|https://github.com/apache/commons-lang/compare/3ce7f9eecfacbf3de716a8338ad4929371a66ca2...4282efae5f4ab456cef3acac5574f13f4f450b9e||
+|https://github.com/apache/commons-lang/compare/3ce7f9eecfacbf3de716a8338ad4929371a66ca2...4282efae5f4ab456cef3acac5574f13f4f450b9e|Commit message doesn't really match change, which fixes a typo in a comment|
 |https://github.com/apache/commons-lang/compare/585b1cb97b4b9e81b55d68e04b6c1e1195058a8f...5a87fa172eb1368fe413af34511d1eb3f2674a9f|"Add missing JavaDocs to make checkstyle happy."|
 |https://github.com/apache/commons-lang/compare/7587431987258e94748d5f2fda1e6ca049a21600...53def501409cd1f9e20ac43edba6f2949bb366c8|Removes wildcard static import; I'm guessing it fixes a checkstyle failure.|
 |https://github.com/apache/commons-lang/compare/b7cc7a1c7ba803e37218e53825c8aa1534071796...d61090ab64dcf411d7f1db0b6a9890af74238580|Modifies checkstyle suppressions and pom.xml|
-|https://github.com/apache/commons-lang/compare/f2d8493ac44995170ff84bb895e3a73e0127cc68...daeed97201c060563c9509e7d63b23094cb31664|...commit message suggests that something is actually done, but actual change is removal of whitespace in a comment. Sam confused.|
+|https://github.com/apache/commons-lang/compare/f2d8493ac44995170ff84bb895e3a73e0127cc68...daeed97201c060563c9509e7d63b23094cb31664|...commit message suggests that something is actually done, but actual change is removal of whitespace in a comment. Am confused.|
 |https://github.com/bwhmather/verktyg/compare/71dc420c22fadbae064c46b426e093bec7b86f32...2c50fdf92f285a98badbdfa2d72ccc27f34d4b11||
 |https://github.com/byteweaver/django-coupons/compare/4776a4e472e3a14cf475e95f0e146fc3f79b50eb...8368e76e93962d1e790da9249a829da2046088f5|Fixes tests.|
 |https://github.com/Cal-CS-61A-Staff/ok/compare/1aedbbaaa92d76b47f54d475ed9f42759dd370ca...80fca8de8e8dbd07c59688a98bd4d8fa89c022a4|Thing 1: This repo is a UC Berkeley course repo ([https://cs61a.org/])|
