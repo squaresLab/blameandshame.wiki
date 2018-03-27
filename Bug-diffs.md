@@ -1,6 +1,6 @@
 |Link|Failing Build|Passing Build|Comments|
 |----|-------------|-------------|--------|
-|[apache/commons-lang 0446364f..859224ff](https://github.com/apache/commons-lang/compare/0446364ffa1c476dfdd95df5be94444f847973f3...859224ffadb79147088840732236c1fad341d842)|||[Linter hated the * imports](https://travis-ci.org/apache/commons-lang/jobs/224002124)|
+|[apache/commons-lang 0446364f..859224ff](https://github.com/apache/commons-lang/compare/0446364ffa1c476dfdd95df5be94444f847973f3...859224ffadb79147088840732236c1fad341d842)|[x](https://travis-ci.org/apache/commons-lang/jobs/224002124)|[x](https://travis-ci.org/apache/commons-lang/jobs/224042543)|Linter hated the * imports|
 |[apache/commons-lang 27d3d40f..e702828e](https://github.com/apache/commons-lang/compare/27d3d40f7c6e97979d08517b0c04c1bb1774a9b2...e702828e7b34c6a9f1ae4eb6bbf07e60445ec8aa)|||Fixes test, modifies checkstyle suppressions. JL: This one failed because [the file contained tabs](https://travis-ci.org/apache/commons-lang/jobs/212643973)|
 |[apache/commons-lang 314b6b56..8cafd87c](https://github.com/apache/commons-lang/compare/314b6b56bec4af56dba667d66a25c1613f4bc800...8cafd87c83f4197f7e8d14de8cba453c844266c0)||||
 |[apache/commons-lang 3ce7f9ee..4282efae](https://github.com/apache/commons-lang/compare/3ce7f9eecfacbf3de716a8338ad4929371a66ca2...4282efae5f4ab456cef3acac5574f13f4f450b9e)|||Commit message doesn't really match change, which fixes a typo in a comment|
