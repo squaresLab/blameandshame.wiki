@@ -35,29 +35,29 @@
 |https://github.com/GoClipse/goclipse/compare/3ca0ff474441288510ade60bcd2ecefdf04f78ba...5189978cec596ca86f7247d23fb439ade9288647||
 |https://github.com/GoClipse/goclipse/compare/4eea39a450d9a07781cff3a6a923cf0d06ad08d9...21836d765607c06fea7dbee83caf4e932aa45e5c||
 |https://github.com/GoClipse/goclipse/compare/55e69a58a8ae0268ba1630743f7e6a9778ea6d95...8d38732ce322b7cf69fead1879bcb0fb8a56ae69||
-|https://github.com/GoClipse/goclipse/compare/7c6dc7a12e0dedde5a934106ddbb282ebaf8d0cd...8465a83c712eaf95e965112e77b190de0065ff6a||
+|https://github.com/GoClipse/goclipse/compare/7c6dc7a12e0dedde5a934106ddbb282ebaf8d0cd...8465a83c712eaf95e965112e77b190de0065ff6a|Fixes tests.|
 |https://github.com/GoClipse/goclipse/compare/d3272165138be4e581379e84f0e0c0f293eb9c47...1b15b05debe5dfee58e616a719c319a86c206e1d||
 |https://github.com/GoClipse/goclipse/compare/f737d664794570bb2a319d7bff9111f2c0ca9e0a...1f7bf7775a8cd5e33a0507a2f41abb712ae4917f||
 |https://github.com/GoClipse/goclipse/compare/fae24137004dc085ecfd4cbacc992a5431259163...7c19db3e841bf193bd35e36718c7a3e30e57bc51||
-|https://github.com/HubTurbo/HubTurbo/compare/083ce6be5baa432d43bf94e51c414e75c07c2cbd...14a3c6b34d401e65df4cf46201e6ee6ae53b6192||
-|https://github.com/HubTurbo/HubTurbo/compare/4230c47e3b4c83155cab99a0bc791a63c7f32b3e...65546d5522bc5977aeedbf797a3c4254615a6ae9||
+|https://github.com/HubTurbo/HubTurbo/compare/083ce6be5baa432d43bf94e51c414e75c07c2cbd...14a3c6b34d401e65df4cf46201e6ee6ae53b6192|Removes failing tests, effectively.|
+|https://github.com/HubTurbo/HubTurbo/compare/4230c47e3b4c83155cab99a0bc791a63c7f32b3e...65546d5522bc5977aeedbf797a3c4254615a6ae9|Revert "remove unused imports" which is SO CONFUSING.|
 |https://github.com/HubTurbo/HubTurbo/compare/596b67a407bfcf2277691b892babcaba13927ce9...6b585feb515bdf0f47eb6a52257460cfda7126aa||
 |https://github.com/HubTurbo/HubTurbo/compare/7c653df23a57bca2e6e7095577a4ce032e09022d...ce7e41467c37f4a1f4493f02495ba75693ded05c||
-|https://github.com/HubTurbo/HubTurbo/compare/ec88d7cc62217d4bd56caed0f6cee6200569dd95...f62652a8e7087ae749fdcec115b315053b46e9b2||
+|https://github.com/HubTurbo/HubTurbo/compare/ec88d7cc62217d4bd56caed0f6cee6200569dd95...f62652a8e7087ae749fdcec115b315053b46e9b2|Deletes unused class. Commit message says "merge branch tests" but all I see is the class deletion.|
 |https://github.com/puniverse/quasar/compare/0762868b630c1abbccc30d4ab54c4477a7bc9784...863900754e4e41904f6102cb9d5ab4d509afd4ac||
-|https://github.com/puniverse/quasar/compare/16edc6f5079f3bcbe9e63d306ed6a055fa2c7811...693fee055907b11e94ed1867ff378a62b445b28b||
+|https://github.com/puniverse/quasar/compare/16edc6f5079f3bcbe9e63d306ed6a055fa2c7811...693fee055907b11e94ed1867ff378a62b445b28b|Fixes test.  Also, commit message is a heart.|
 |https://github.com/puniverse/quasar/compare/269d73a67a572a4ef0656847ee908a05b055a0f1...0057c2869fd1c602bd2febd634850f3ab206e164||
-|https://github.com/puniverse/quasar/compare/4f3516d03bdf842e48e436869b67e8a1633ae55d...a64bede1ca10a6f875a3d83d2f3ce25cdc06faeb||
-|https://github.com/puniverse/quasar/compare/53c00c1694d16b38d4efa6764ce99e163a023401...602e6c9524ab5c1bfeed46a026644fb687430059||
-|https://github.com/puniverse/quasar/compare/6eee173ded5864767a44fabcb3fa03205421ab85...16c92779fd371b301f060414bbeea8a452afb448||
-|https://github.com/raphw/byte-buddy/compare/020544689d3c6fc9a4af8c6088239d1734cd12ba...c9b07824236c83961f37d1eaf545a57e2729c130||
+|https://github.com/puniverse/quasar/compare/4f3516d03bdf842e48e436869b67e8a1633ae55d...a64bede1ca10a6f875a3d83d2f3ce25cdc06faeb|Modifies build.gradle|
+|https://github.com/puniverse/quasar/compare/53c00c1694d16b38d4efa6764ce99e163a023401...602e6c9524ab5c1bfeed46a026644fb687430059|Modifies build.gradle|
+|https://github.com/puniverse/quasar/compare/6eee173ded5864767a44fabcb3fa03205421ab85...16c92779fd371b301f060414bbeea8a452afb448|Fixes (deletes) tests|
+|https://github.com/raphw/byte-buddy/compare/020544689d3c6fc9a4af8c6088239d1734cd12ba...c9b07824236c83961f37d1eaf545a57e2729c130|Fixes test|
 |https://github.com/raphw/byte-buddy/compare/45bdba6f330f04aec55ecf72163df4affc7e91fd...87efb8b467105ef35c87b12761af18e8da193a4a||
-|https://github.com/raphw/byte-buddy/compare/59caf763ae3784ce5fea191d75104de2b9433093...54237707779eaee9811d749084ecee75b36bcf0f||
+|https://github.com/raphw/byte-buddy/compare/59caf763ae3784ce5fea191d75104de2b9433093...54237707779eaee9811d749084ecee75b36bcf0f|Fixes test|
 |https://github.com/raphw/byte-buddy/compare/5a2cc59b4bc18b778047c0b3775953155491cecc...61eb2bc5248803e2f1efa24cf5589a41ba435a14||
 |https://github.com/raphw/byte-buddy/compare/6c0f13fca731b3dc2b7346843e82bde8f2dc7907...82c18a6fb4d38bb259a6da50e8b21bb919a48445||
 |https://github.com/raphw/byte-buddy/compare/89cf897b57ad7338280436973e811e77c3c46bfa...8dd23cddaed72b27cefc0361ce4b8b79d4d8cd3a||
 |https://github.com/raphw/byte-buddy/compare/98b7a43be064284894051223b8a0714620c70990...4cd8bf4b106954f0dde93d8dabd62bd8eba541ab||
-|https://github.com/raphw/byte-buddy/compare/d4c95ad9f995caeb94219e13882f21994830d4a5...369aedba21473804e5bfa403ceac9a1ffa1904a9||
+|https://github.com/raphw/byte-buddy/compare/d4c95ad9f995caeb94219e13882f21994830d4a5...369aedba21473804e5bfa403ceac9a1ffa1904a9|Fixes test|
 |https://github.com/raphw/byte-buddy/compare/e7ec728a15235fd5818ad342fdbba1d8c3d30447...81da4a8f4ad15039b859d2af82c9849908b4152b||
 |https://github.com/rinde/RinSim/compare/936dfff4b1663569ac7b276d28c0641f76cfa636...6719bc8de2c9b1eb62c35c0c13123570033405b0|Fixes test|
 |https://github.com/rinde/RinSim/compare/a44f0ddd504a1018d9963d86d918753b8b4e862d...1acf59c741c17253c9a57e5c1e325b37de02b6f4|Fixes test|
