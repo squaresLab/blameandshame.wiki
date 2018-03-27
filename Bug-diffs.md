@@ -23,7 +23,7 @@
 |https://github.com/cbeust/testng/compare/cd97c53cc236bc6aecbf8da4c57329ed54d6cca5...33658e092e2ea113f39cf5e585d81142651d8dd9|Fixes tests.|
 |https://github.com/cbeust/testng/compare/d31a1e62af0479a751fd21803f72912ea114cc6d...2296d9bf204009fda8f7ff155eb07fc6aadaf132|Fix test, and classpath.|
 |https://github.com/checkstyle/checkstyle/compare/4a7d16a600e67f26b2188e222f9616c298f8ed31...519c99902fd56123383e21f007ab69c55b16fd2e|Disables checks (in an xml) to avoid a NPE in that check, presumably. This is awesome because it's TOTALLY an "overfitting" human patch.  I am amused.|
-|https://github.com/checkstyle/checkstyle/compare/4e5be63031a9eb9ccfd62399f554f54e72df9337...620f59331ebeca9e2536aedd286481902c83ed4c|...adds a comment to a file called circle.yml.  A COMMENT. WHY DID THIS BUILD FAIL.|
+|https://github.com/checkstyle/checkstyle/compare/4e5be63031a9eb9ccfd62399f554f54e72df9337...620f59331ebeca9e2536aedd286481902c83ed4c|...adds a comment to a file called circle.yml.  A COMMENT. WHY DID THIS BUILD FAIL. JL: Took a minute to find the failing [issue](https://github.com/checkstyle/checkstyle/pull/2851). It looks like this is another instance of "bad commit message".|
 |https://github.com/checkstyle/checkstyle/compare/53f5766628184d4fc6bf7d5be39c8a526bc2a13f...1bd277e9ac133f79ddb8645b59bdce89300a90d7|Modifies README.  WHY DID A BUILD FAIL.|
 |https://github.com/checkstyle/checkstyle/compare/58f3c6996f38d0d74828689fbab3311244f8afc5...759b932a487f75289c414b2be0f323a944ec995b|Removes trailing whitespace in an XML file and why did this make a build fail? PENGUINS.|
 |https://github.com/checkstyle/checkstyle/compare/6370bd4a8ad7f2affeece4bcfcfa0dcd9b13a01d...a15aacf77a4fd9c678ac7f28b90d9eaadd244af8|Fixes tests.|
